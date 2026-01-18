@@ -1,10 +1,10 @@
 class SyncClip < Formula
   desc "Sync-clip: Remote clipboard synchronization tool"
   homepage "https://github.com/sokinpui/sync-clip"
-  url "https://github.com/sokinpui/sync-clip/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "3fa4279df03971ad37f996cf3225487ee7d61a6b3f779829686395db3a0b6430"
+  url "https://github.com/sokinpui/sync-clip/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "48785343a8f9a017b658e93446142f166ecadedc0fab542ae3a17d1232a3cc57"
   license "MIT"
-  version "0.1.0"
+  version "0.1.1"
 
   depends_on "go" => :build
 
